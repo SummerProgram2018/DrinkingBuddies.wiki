@@ -48,3 +48,24 @@ The code written in Android Studio was designed for a Nexus5X model, so while th
 
 ## Additional Requirements
 It is required that any user running the app have an operating system over version 4.1 (Jellybean).
+
+# User Interface Prototype
+## Prototype Overview
+
+## Guide Pages
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/1.png">
+<br><br><br><br><br><br>Initially, users are presented with a guide on how to navigate the app and use its features.<br><br><br><br><br><br><br><br><br><br>
+
+## Profile Set Up
+
+## Preferences
+
+## Matching
+
+## Chat
+
+## Destination
+
+## Reviews
+
+## Profiles
