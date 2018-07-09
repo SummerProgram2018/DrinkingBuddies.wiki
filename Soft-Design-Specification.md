@@ -16,18 +16,18 @@
 # UML Modelling
 ## Deployment Diagrams
 
-
+![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/deplyment.png)
 ## CRC Cards and Class Diagrams
 
 
 ## Behaviour: Sequence and/or state diagrams
-Initial start-up:
+Initial start-up:\
 ![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/Sequence%20Diagram%201-Initial%20Start%20up.png)
 
-Matching:
+Matching:\
 ![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/Sequence%20Diagram%201-Match2.png)
 
-Reviews:
+Reviews:\
 ![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/Sequence%20Diagram%201-Review.png)
 
 ## Persistence
