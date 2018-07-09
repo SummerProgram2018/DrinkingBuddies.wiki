@@ -12,7 +12,7 @@ Chiau Global aims to revolutionise the social aspect of meeting up for drinks th
 ## Scope
 | Inside Scope| Outside Scope|
 | ------------- |-------------|
-| <ul><li>Multiple-page guide outlining the proper use of the app on initial start-up</li><li>Create an account on first use of the app where users can fill in their details and upload a photo</li><li>Front-end of the app implemented to demo the user interface</li><li>Update profile and drinking preferences</li><li>Basic chat system to allow users to input a message with their photo and timestamp</li><li>Review system for rating drinks and business</li><li>‘Report users’ functionality with a button and an optional message</li></ul>| <ul><li>Matching with other users based on location</li><li>Partnership with local businesses to recommend their establishment to users</li></li><li>Verification of accounts through use of a Chinese citizenship number</li><li>Group chat between multiple users</li><li>App security and data encryption</li> |
+| <ul><li>Multiple-page guide outlining the proper use of the app on initial start-up</li><li>Create an account on first use of the app where users can fill in their details and upload a photo</li><li>Front-end of the app implemented to demo the user interface</li><li>Update profile and drinking preferences</li><li>Basic chat system to allow users to input a message with their photo and timestamp</li><li>Review system for rating drinks and business</li><li>‘Report users’ functionality with a button and an optional message</li></ul>|<ul><li>Matching with other users based on location</li><li>Partnership with local businesses to recommend their establishment to users</li><li>Verification of accounts through use of a Chinese citizenship number</li><li>Group chat between multiple users</li><li>App security and data encryption</li></ul> |
 
 ## Glossary
 
@@ -56,16 +56,63 @@ It is required that any user running the app have an operating system over versi
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/1.png">
 <br><br><br><br><br><br>Initially, users are presented with a guide on how to navigate the app and use its features.<br><br><br><br><br><br><br><br><br><br>
 
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/2.png">
+<br><br><br><br><br><br>After swiping to the last guide page, the user can press the above button shown to create an account.<br><br><br><br><br><br><br><br><br><br>
+
 ## Profile Set Up
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/3.png">
+<br><br><br><br><br><br>On this page you can create your account by inputting your details into the text fields. Press the ‘next’ button to go to the Confirm information Page.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/4.png">
+<br><br><br><br><br><br>On this page you can verify your information.Then press the ‘Done’ button can go to the Preference Page.<br><br><br><br><br><br><br><br><br><br>
 
 ## Preferences
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/5.png">
+<br><br><br><br><br><br>Preference Page.On this page you can setup the Type of Drink. Press Next button to setup the other preference.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/6.png">
+<br><br><br><br><br><br>Preference Page.On this page you can setup the Number of People.Press Next button to setup the other preference.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/7.png">
+<br><br><br><br><br><br>Preference Page.On this page you can setup the Age Bracket. Press Next button to the Welcome Page.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/8.png">
+<br><br><br><br><br><br>Welcome Page. Press the LET’S START button to the Matching Page.<br><br><br><br><br><br><br><br><br><br>
 
 ## Matching
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/9.png">
+<br><br><br><br><br><br>Users are able to view their requests and change their preferences of groupsize,type of drink,and range before pressing find to search for people around them.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/10.png">
+<br><br><br><br><br><br>Request Page.On this page,you can write down your requests.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/11.png">
+<br><br><br><br><br><br>Welcome Page. Press the LET’S START button to the Matching Page.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/12.png">
+<br><br><br><br><br><br>Groupsize Page.On this page,you can choose the group size.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/13.png">
+<br><br><br><br><br><br>Type of Drink Page.On this page,you can choose the type of drink.<br><br><br><br><br><br><br><br><br><br>
 
 ## Chat
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/14.png">
+<br><br><br><br><br><br>The Chat Tab.On this page,you can see the group chat,and you can chat with your group member.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/15.png">
+<br><br><br><br><br><br>An example of the UI of a group chat.<br><br><br><br><br><br><br><br><br><br>
 
 ## Destination
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/16.png">
+<br><br><br><br><br><br>Main layout of the destination tab. Shows how many people in the group have arrived, different drink suggestions as well as an alert button in case anything goes wrong.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/18.png">
+<br><br><br><br><br><br>Confirmation screen after pressing the alert button.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/17.png">
+<br><br><br><br><br><br>An example of the screen to review a drink.<br><br><br><br><br><br><br><br><br><br>
 
 ## Reviews
+
 
 ## Profiles
