@@ -11,9 +11,40 @@ Chiau Global aims to revolutionise the social aspect of meeting up for drinks th
 
 ## Scope
 | Inside Scope| Outside Scope|
-| :------------- |:-------------|
-| jj     | Low |
+| ------------- |-------------|
+| <ul><li>Multiple-page guide outlining the proper use of the app on initial start-up</li><li>Create an account on first use of the app where users can fill in their details and upload a photo</li><li>Front-end of the app implemented to demo the user interface</li><li>Update profile and drinking preferences</li><li>Basic chat system to allow users to input a message with their photo and timestamp</li><li>Review system for rating drinks and business</li><li>‘Report users’ functionality with a button and an optional message</li></ul>| <ul><li>Matching with other users based on location</li><li>Partnership with local businesses to recommend their establishment to users</li></li><li>Verification of accounts through use of a Chinese citizenship number</li><li>Group chat between multiple users</li><li>App security and data encryption</li> |
 
 ## Glossary
 
 ## Overview
+The main content of our project is to make a demo of the social application . The main function of the app is for people who love to make friends and want to make friends, and let them know each other.
+Project Innovation: Through a survey of social applications in Australia and China,we found that such kind of social apps are rare.And our app is suitable for Australian and Chinese users.
+Project Inspiration Source: Before the project started, I gather some information of Australian on the Internet and came to the conclusion that we all love to go out and drink. So we considered combining drinking with friends and decided to make our Drinking Buddies.
+Project concept: In China, we have popular social apps like WeChat and QQ.There also have Facebook like Wechat and QQ in Australia.But we basically don't have this kind of application that can combine drinking with friends, and we think this will be popular. On the one hand, we have solved the problem of we may don’t have this kind of APP.On the other hand, we help people who don't have time to socialize offline.
+
+# Use Cases
+## Actor & Stakeholder Table
+| Name of Actor        | Stakeholder Classification| Consideration Justification |
+| ------------- |:-------------| -----|
+| App Users     | Consumer | The user must be considered at each stage of planning and implementation in order to deliver a service that improves their social drinking experience. A user-focus has been adopted to increase the number of app downloads that will be essential for matching based on nearby users.|
+| Businesses - Restaurants, Bars, cafés     | Retailer|   Establishments will be responsible for the monetisation of Drinking Buddies. This is through partnership where local businesses can sponsor their content to appear highlighted or suggested to users. This strategy ensures that pop-up and banner advertisements won’t be required, ultimately improving the app experience.|
+
+## Main Use-case Diagram
+![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/UserCaseDiagramV2.png "Logo Title Text 1")
+
+# User Stories
+## Case 1
+Drinking Buddies is designed for any individuals or groups looking to meet new people over a drink of their preference. A possible scenario is someone who has just moved to a new city and perhaps does not know anyone there. Drinking Buddies is the perfect way to meet new friends and bond over a common interest in drink choice. Another possible outcome for this scenario is the city that the user has moved to is known for a having a specialty in a certain drink choice. Drinking Buddies suggests new venues and drink options for the user to try which would be a great way to get to know the city better.
+
+## Case 2
+The other main case of users that Drinking Buddies caters for is anyone with a busy schedule who struggles to find time to meet up with their friends. Drinking Buddies not only places the users into a group chat to find a time to meet, but further provides options to automatically suggest a time to meet based off the groups calendars, and also different venues and drink options based off companies partnering and sponsoring the app.
+
+# Other / Non-functional Requirements
+## Environmental Requirements
+Users will need to be in a populated space where there is a large variety of establishments offering drink options, as well as other users who will also be utilizing the app. Drinking Buddies will not work as intended in rural areas.
+
+## Hardware Requirements
+The code written in Android Studio was designed for a Nexus5X model, so while the app will still function for any other android device, it is optimised for the Nexus5X.
+
+## Additional Requirements
+It is required that any user running the app have an operating system over version 4.1 (Jellybean).
