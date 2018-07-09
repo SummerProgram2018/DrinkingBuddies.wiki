@@ -15,3 +15,31 @@
 
 # UML Modelling
 ## Deployment Diagrams
+
+
+## CRC Cards and Class Diagrams
+
+
+## Behaviour: Sequence and/or state diagrams
+
+
+## Persistence
+The following list is all the stored data that remains upon exiting the app.
+* Profile information
+* Chat history
+* Reviews
+* Previous requests
+* Drink preferences
+* User reports
+
+# Non-functional requirements
+* Server big enough to handle enough traffic on the app if many users are utilizing the app at the same time.
+* Security
+   * Encrypt the files storing personal data and conversations.
+   * Verification of accounts to make sure people are who they say they are.
+
+# Initial test plan
+The emulator which features an Android Virtual Device (AVD) on Android Studio will be used for continuous testing of small implementations of the app. This will also be primarily used for checking the layout and the functionality of the widgets.
+
+# Wireframes
+
