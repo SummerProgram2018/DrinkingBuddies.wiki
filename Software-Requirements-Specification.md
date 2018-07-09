@@ -53,6 +53,7 @@ There are also an array of environmental requirements for the end user once the 
 
 ## Hardware Requirements
 A variety of hardware is required for the development of the Drinking Buddies prototype:
+
 | Tool        | Description|
 | :------------- |:-------------|
 | Internet Connection     | Strong enough connection to the internet to be able to download IDE's, view web pages for research etc.|
