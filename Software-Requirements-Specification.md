@@ -3,7 +3,8 @@
 | :------------- |:-------------| :-----|
 | New Team     | Low | Get to know each members strengths and weaknesses and assign relevant roles based off that |
 | Unfamiliar with coding language/style      | High|  Go through online tutorials, man pages, online examples to become more familiar with Java and app development as a whole |
-| zebra stripes | are neat      |    $1 |
+| New environment | Medium     |    Find locations such as group meeting rooms for a quieter space to work with less distractions. Use phones as personal hotspots when the wifi is being extremely slow |
+| Version Control | Medium     |    Make sure every team member is set up correctly with Git and knows how to use it effectively |
 
 # Introduction
 ## Goal
@@ -51,53 +52,54 @@ It is required that any user running the app have an operating system over versi
 
 # User Interface Prototype
 ## Prototype Overview
+![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/Drinking%20Buddies.jpg "Main overview of all tabs and pages in the App. Essentially a wireframe.")
 
 ## Guide Pages
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/1.png">
 <br><br><br><br><br><br>Initially, users are presented with a guide on how to navigate the app and use its features.<br><br><br><br><br><br><br><br><br><br>
 
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/2.png">
-<br><br><br><br><br><br>After swiping to the last guide page, the user can press the above button shown to create an account.<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>After swiping to the last guide page, the user can press the button shown to create an account.<br><br><br><br><br><br><br><br><br><br>
 
 ## Profile Set Up
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/3.png">
 <br><br><br><br><br><br>On this page you can create your account by inputting your details into the text fields. Press the ‘next’ button to go to the Confirm information Page.<br><br><br><br><br><br><br><br><br><br>
 
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/4.png">
-<br><br><br><br><br><br>On this page you can verify your information.Then press the ‘Done’ button can go to the Preference Page.<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>Example UI of the user inputting their personal details when initially creating an account.<br><br><br><br><br><br><br><br><br><br>
 
 ## Preferences
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/5.png">
-<br><br><br><br><br><br>Preference Page.On this page you can setup the Type of Drink. Press Next button to setup the other preference.<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>First preference option allowing the user to select their preferred drink.<br><br><br><br><br><br><br><br><br><br>
 
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/6.png">
-<br><br><br><br><br><br>Preference Page.On this page you can setup the Number of People.Press Next button to setup the other preference.<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>Second preference option letting the user set how many people they would like to meet up with.<br><br><br><br><br><br><br><br><br><br>
 
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/7.png">
-<br><br><br><br><br><br>Preference Page.On this page you can setup the Age Bracket. Press Next button to the Welcome Page.<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>Third preference option lets the user set the age bracket of the people they are interested meeting up with.<br><br><br><br><br><br><br><br><br><br>
 
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/8.png">
-<br><br><br><br><br><br>Welcome Page. Press the LET’S START button to the Matching Page.<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>Final page after setting up an account. Pressing the "Let's start!" button first takes the user to the matching tab.<br><br><br><br><br><br><br><br><br><br>
 
 ## Matching
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/9.png">
 <br><br><br><br><br><br>Users are able to view their requests and change their preferences of groupsize,type of drink,and range before pressing find to search for people around them.<br><br><br><br><br><br><br><br><br><br>
 
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/10.png">
-<br><br><br><br><br><br>Request Page.On this page,you can write down your requests.<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>Layout of users looking at their requests.<br><br><br><br><br><br><br><br><br><br>
 
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/11.png">
-<br><br><br><br><br><br>Welcome Page. Press the LET’S START button to the Matching Page.<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>Option for the user to change their preference for the group size.<br><br><br><br><br><br><br><br><br><br>
 
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/12.png">
-<br><br><br><br><br><br>Groupsize Page.On this page,you can choose the group size.<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>Option for the user to change their preference for the type of drink.<br><br><br><br><br><br><br><br><br><br>
 
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/13.png">
-<br><br><br><br><br><br>Type of Drink Page.On this page,you can choose the type of drink.<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>Option for the user to select the range on a map they would be willing to travel to.<br><br><br><br><br><br><br><br><br><br>
 
 ## Chat
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/14.png">
-<br><br><br><br><br><br>The Chat Tab.On this page,you can see the group chat,and you can chat with your group member.<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>Main layout of the Chat tab. Can view existing chats.<br><br><br><br><br><br><br><br><br><br>
 
 <img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/15.png">
 <br><br><br><br><br><br>An example of the UI of a group chat.<br><br><br><br><br><br><br><br><br><br>
@@ -113,6 +115,15 @@ It is required that any user running the app have an operating system over versi
 <br><br><br><br><br><br>An example of the screen to review a drink.<br><br><br><br><br><br><br><br><br><br>
 
 ## Reviews
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/19.png">
+<br><br><br><br><br><br>Layout of the review tab. Will show reviews for certain drinks/establishments.<br><br><br><br><br><br><br><br><br><br>
 
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/20.png">
+<br><br><br><br><br><br>Example layout of the user reviewing an establishment.<br><br><br><br><br><br><br><br><br><br>
+
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/21.png">
+<br><br><br><br><br><br>Example layout of the user reporting an individual that they met up with. The user has to provide reasoning.<br><br><br><br><br><br><br><br><br><br>
 
 ## Profiles
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/22.png">
+<br><br><br><br><br><br>Layout of the profile tab. All personal information can be viewed and changed here.<br><br><br><br><br><br><br><br><br><br>
