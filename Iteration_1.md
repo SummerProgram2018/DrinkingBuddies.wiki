@@ -12,21 +12,47 @@ In the first iteration, there were only a few basic features that were aimed to 
 
 | Name | Role | Description |
 | :------------- |:-------------| :-----|
-| Jonah | jjj| jjj |
-| Luis | jjj| jjj |
-| Aira | jjj| jjj |
-| Jonny | jjj| jjj |
-| Wesley | jjj| jjj |
-| Mannie | jjj| jjj |
+| Luis | Team Leader/System Architect | jjj |
+| Jonah | Requirements Analyst/Technical documentation/User documentation | jjj |
+| Aira | Quality Control/Technical documentation/User documentation | jjj |
+| Jonny | User Interface/Technical documentation/User documentation | jjj |
+| Wesley | Programmer | jjj |
+| Mannie | Marketing Analyst/User documentation | jjj |
 
 
 # Task Management
+## Issues
+
+| Issue | Description |
+| :------------- |:-------------|
+| Setting up necessary software/equipment| During the first few days, there was a lot of time spent trying to download and set up the Android Studio IDE as well as the correct emulators|
+| Internet Connection | The internet connection has been unreliable and is prone to randomly dropping out, and even just straight up not connecting |
+| Version control | There were a few issues regarding the version control we are implementing for this project. The biggest being lack of experience using version control which has led to some confusion |
+
+## Total Estimation
+Below is a breakdown of each goal and when it is expected to be completed by.
+
+| Goal | Expected date of completion |
+| :------------- |:-------------|
+|  Design app layout  | 03/07/2018 |
+|  Basic UI functionality  | 06/07/2018 |
+|  Server  | 08/07/2018 |
+|  Database  | 08/07/2018 |
+
+## Screenshots
 
 # Documentation
 
 # Meeting Summaries
 
+| Date | Minutes |
+| :------------- |:-------------|
+|  04/07/2018  | <ul><li>Group discussion sorting out individual strengths and weaknesses</li><li>Sorted out team roles and basic tasks each member should get started on</li> |
+|  05/07/2018  | <ul><li>Updates on where everyone was at with their designated work from the day prior</li><li>Delegation of tasks that need to be completed before the demo on friday afternoon</li> |
+
 # Retrospective
+**Friday 06/07/2018 1:30pm**
+After the first week of development, the entire team reflected on what got achieved and what could have been improved. It was clear that in the first few days progress was slow due to issues downloading the IDE's and emulators. This could have been better improved if these tasks were already completed back in Australia with faster and more reliable internet connections. Some members of the team were also unfamiliar with Java and app development as a whole. This could have been less of an issue with more preparation before the program in learning the basics of Java and getting used to the Android Studio IDE.
 
 # Process, Methods & Tools
 
