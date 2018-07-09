@@ -57,7 +57,7 @@ After the first week of development, the entire team reflected on what got achie
 | :------------- |:-------------| :-------------|
 |  Downloading IDE's/Emulators| Regular process to download software | <ul><li>Internet Connection</li><li>Laptops</li>|
 |  Design App Layout | Use design software and communicate as a team to decide and create mock sketches of what the layout should look like | <ul><li>Internet Connection</li><li>Laptops</li><li>Design Software</li><li>Group meeting space</li> |
-|  Basic UI Functionality| Look at online tutorials and examples to get a better understanding of app development and apply that to the Drinking Buddies project | <ul><li>Internet Connection</li><li>Laptops</li><ul><li>Android Studio</li><li>Emulators</li>|
+|  Basic UI Functionality| Look at online tutorials and examples to get a better understanding of app development and apply that to the Drinking Buddies project | <ul><li>Internet Connection</li><li>Laptops</li><li>Android Studio</li><li>Emulators</li>|
 |  Look into options for the server | Online research | <ul><li>Internet Connection</li><li>Laptops</li>|
 |  Look into options for the database | Online research | <ul><li>Internet Connection</li><li>Laptops</li>|
 
