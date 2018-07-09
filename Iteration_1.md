@@ -51,9 +51,10 @@ Below is a breakdown of each goal and when it is expected to be completed by.
 |  05/07/2018  | <ul><li>Updates on where everyone was at with their designated work from the day prior</li><li>Delegation of tasks that need to be completed before the demo on friday afternoon</li> |
 
 # Retrospective
-**Friday 06/07/2018 1:30pm**
+**Friday 06/07/2018 1:30pm**<br>
 After the first week of development, the entire team reflected on what got achieved and what could have been improved. It was clear that in the first few days progress was slow due to issues downloading the IDE's and emulators. This could have been better improved if these tasks were already completed back in Australia with faster and more reliable internet connections. Some members of the team were also unfamiliar with Java and app development as a whole. This could have been less of an issue with more preparation before the program in learning the basics of Java and getting used to the Android Studio IDE.
 
 # Process, Methods & Tools
 
 # Next Iteration Planning
+Iteration 1 set up Iteration 2 nicely as most tasks are already planned and delegated. The mock sketches of the layouts of each tab serve as a template of what is hoped to be achieved by the demo for the prototype, so for Iteration 2 most of the work is just executing the already planned tasks.
