@@ -42,4 +42,4 @@ The following list is all the stored data that remains upon exiting the app.
 The emulator which features an Android Virtual Device (AVD) on Android Studio will be used for continuous testing of small implementations of the app. This will also be primarily used for checking the layout and the functionality of the widgets.
 
 # Wireframes
-
+![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/Drinking%20Buddies.jpg)
