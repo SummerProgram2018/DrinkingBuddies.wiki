@@ -18,10 +18,7 @@ Chiau Global aims to revolutionise the social aspect of meeting up for drinks th
 ## Glossary
 
 ## Overview
-The main content of our project is to make a demo of the social application . The main function of the app is for people who love to make friends and want to make friends, and let them know each other.
-Project Innovation: Through a survey of social applications in Australia and China,we found that such kind of social apps are rare.And our app is suitable for Australian and Chinese users.
-Project Inspiration Source: Before the project started, I gather some information of Australian on the Internet and came to the conclusion that we all love to go out and drink. So we considered combining drinking with friends and decided to make our Drinking Buddies.
-Project concept: In China, we have popular social apps like WeChat and QQ.There also have Facebook like Wechat and QQ in Australia.But we basically don't have this kind of application that can combine drinking with friends, and we think this will be popular. On the one hand, we have solved the problem of we may don’t have this kind of APP.On the other hand, we help people who don't have time to socialize offline.
+Drinking Buddies is a social platform which allows users to match up with others based off their drink preference. Users select their preferences for group size, type of drink, and location, and are matched with other users with similar selections. Drinking Buddies also offers a solution to users with busy schedules who struggle to find a time to meet up with friends. With options to automatically pick a time to meet based off synced calendars, as well as providing suggestions for where to go, meeting up with friends will never be easier and straightforward.
 
 # Use Cases
 ## Actor & Stakeholder Table
@@ -42,10 +39,27 @@ The other main case of users that Drinking Buddies caters for is anyone with a b
 
 # Other / Non-functional Requirements
 ## Environmental Requirements
-Users will need to be in a populated space where there is a large variety of establishments offering drink options, as well as other users who will also be utilizing the app. Drinking Buddies will not work as intended in rural areas.
+There are a variety of environmental requirements employed to create the prototype for Drinking Buddies.
+
+| Tool        | Description|
+| :------------- |:-------------|
+| Google Chrome     | Web browser used for research as well as gaining access to version control|
+| GitHub    | Version control platform used for this project|
+| Git Bash    | Main tool used for all version control related functions e.g. pushing and pulling to/from the repo|
+| Android Studio     | IDE used for developing Drinking Buddies and writing all source code|
+| Emulators    | Used to test the source code to see how the app would look on a physical device|
+
+There are also an array of environmental requirements for the end user once the app is fully functional. Users will need to be in a populated space where there is a large variety of establishments offering drink options, as well as other users who will also be utilizing the app. Drinking Buddies will not work as intended in rural areas.
 
 ## Hardware Requirements
-The code written in Android Studio was designed for a Nexus5X model, so while the app will still function for any other android device, it is optimised for the Nexus5X.
+A variety of hardware is required for the development of the Drinking Buddies prototype:
+| Tool        | Description|
+| :------------- |:-------------|
+| Internet Connection     | Strong enough connection to the internet to be able to download IDE's, view web pages for research etc.|
+| Laptop     | Laptop/Computer which is powerful enough to run android studio and the emulator. Emulators use large amounts of ram|
+| Android Mobile phone     | To see how the app fully functions on a non-emulator device, a physical android mobile phone will be necessary|
+
+It is also worth mentioning the code written in Android Studio was designed for a Nexus5X model, so while the app will still function for any other android device, it is optimised for the Nexus5X.
 
 ## Additional Requirements
 It is required that any user running the app have an operating system over version 4.1 (Jellybean).
