@@ -21,7 +21,14 @@
 
 
 ## Behaviour: Sequence and/or state diagrams
+Initial start-up:
+![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/Sequence%20Diagram%201-Initial%20Start%20up.png)
 
+Matching:
+![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/Sequence%20Diagram%201-Match2.png)
+
+Reviews:
+![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/Sequence%20Diagram%201-Review.png)
 
 ## Persistence
 The following list is all the stored data that remains upon exiting the app.
