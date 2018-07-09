@@ -10,14 +10,14 @@ In the first iteration, there were only a few basic features that were aimed to 
 
 # Team Roles
 
-| Name | Role | Description |
-| :------------- |:-------------| :-----|
-| Luis | Team Leader/System Architect | jjj |
-| Jonah | Requirements Analyst/Technical documentation/User documentation | jjj |
-| Aira | Quality Control/Technical documentation/User documentation | jjj |
-| Jonny | User Interface/Technical documentation/User documentation | jjj |
-| Wesley | Programmer | jjj |
-| Mannie | Marketing Analyst/User documentation | jjj |
+| Name | Role |
+| :------------- |:-------------|
+| Luis | Team Leader/System Architect |
+| Jonah | Requirements Analyst/Technical documentation/User documentation |
+| Aira | Quality Control/Technical documentation/User documentation |
+| Jonny | User Interface/Technical documentation/User documentation |
+| Wesley | Programmer |
+| Mannie | Marketing Analyst/User documentation |
 
 
 # Task Management
