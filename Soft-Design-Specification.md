@@ -1,17 +1,31 @@
-# Main Product Features and Capabilities
+# Introduction Document Goals
+## Main Product Features and Capabilities
 * Allows users to create a profile and update their group size, age bracket and drink preferences
 * Matches users in proximity and forms a group chat from users who have all accepted each other
 * Can report other users at any stage and provide a reason for this action
 * Suggest an establishment and time to the group members along with drinks that have been rated highly among other users
 * Upon completion of their drinking experience, present users with a reviews screen to rate the business and individual drinks
 
-# Risk Management
-| Risk | Probability | Impact | Mitigation |
-| :---: |:---:| :---:| :---: |
-| Not enough people using the app to make it work as intended. | Low-Medium | The app will essentially fail as there are not enough users to fulfil the social aspect which is the main use of the app and the main reason people would want to use it. | A user-focus has been adopted to increase the number of app downloads. This involves not including pop-up and banner ads to improve the user experience.|
-| No companies/ establishments willing to sponsor/partner with Drinking Buddies. | Low-Medium | No sponsors/Partners will result in a loss of revenue for Chiau Global and investors.As well as this, there will be fewer options for the app to suggest to users, lowering the quality of the user experience. |Show the companies the benefits they would gain out of sponsoring. (Increased media attention, generates more foot traffic and business)|
-| Incompletion of reviews | Medium - High | New suggestions feature will fail. Existing reviews can be skewed and provide an inaccurate representation of the establishment/product which can be misleading to users.| Give incentives for users to review their experience and products consumed. (Discounts on certain products, loyalty cards, etc.) |
-|Users falsifying their identity| Medium | Users will be more hesitant to use the app out of fear of matching with dangerous people.This in turn will increase the risk of the app not having enough users to be able to function as intended. | An identity verification system will be implemented where users can supply their Chinese citizenship number, Australian licence number, etc that will be checked against their name. |
+# Related Documentation
+## Risk Management
+For the Risk Management, refer to the Prototype & Risk Status section in the [Software Requirements Specification](https://github.com/SummerProgram2018/DrinkingBuddies/wiki/Software-Requirements-Specification "Software Requirements Specification").
+
+## User Manual
+For the User Manual, refer to the _Guide Pages_ segment in the User Interface Prototype section, also in the [Software Requirements Specification](https://github.com/SummerProgram2018/DrinkingBuddies/wiki/Software-Requirements-Specification "Software Requirements Specification").
+
+## SDS-Review-Summary
+### Problems that came up with the SDS
+| # | Issue |
+| :--- |:---|
+| 1 | Team members were unfamiliar with various aspects of UML Modeling such as Deployment Diagrams, and CRC Cards & Class Diagrams which caused confusion among the team and led to significant amounts of time being spent learning these models and implementing them for our project | 
+| 2 | Team members were originally unclear what the persistence heading entailed however this was later mitigated by talking to the teacher and talking to other groups as well as further online research | 
+| 3 | The risks section in the SDS were describing the risks of the actual product and marketing related risks rather than the risks posed to the actual development of the app | 
+
+### Tasks following the SRS review
+| # | Task | Assigned to | Status |
+|:---|:---|:---|:---|
+| 1 | Fix up risks section of the document | Jonny | Completed |
+| 2 | Continue researching UML modelling and improving on already existing models | Wesley, Jonny | In-progress |
 
 # UML Modelling
 ## Deployment Diagrams
