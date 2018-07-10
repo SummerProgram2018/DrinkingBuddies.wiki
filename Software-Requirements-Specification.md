@@ -1,6 +1,6 @@
 # Prototype & Risk Status
 | Risk        | Severity | Response |
-| :------------- |:-------------| :-----|
+| :--- |:---| :---|
 | New Team     | Low | Get to know each members strengths and weaknesses and assign relevant roles based off that |
 | Unfamiliar with coding language/style      | High|  Go through online tutorials, man pages, online examples to become more familiar with Java and app development as a whole |
 | New environment | Medium     |    Find locations such as group meeting rooms for a quieter space to work with less distractions. Use phones as personal hotspots when the wifi is being extremely slow |
