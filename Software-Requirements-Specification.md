@@ -17,6 +17,15 @@ Chiau Global aims to revolutionise the social aspect of meeting up for drinks th
 | <ul><li>Multiple-page guide outlining the proper use of the app on initial start-up</li><li>Create an account on first use of the app where users can fill in their details and upload a photo</li><li>Front-end of the app implemented to demo the user interface</li><li>Update profile and drinking preferences</li><li>Basic chat system to allow users to input a message with their photo and timestamp</li><li>Review system for rating drinks and business</li><li>‘Report users’ functionality with a button and an optional message</li></ul> | <ul><li>Matching with other users based on location</li><li>Partnership with local businesses to recommend their establishment to users</li><li>Verification of accounts through use of a Chinese citizenship number</li><li>Group chat between multiple users</li><li>App security and data encryption</li></ul> |
 
 ## Glossary
+| Term | Definition |
+| --- | --- |
+| Drinking Buddies | The name of the app |
+| Activity | An activity is a single, focused thing that the user can do. Almost all activities interact with the user |
+| Intent | An intent is an abstract description of an operation to be performed. It can launch an activity |
+| Fragment | A Fragment represents a behavior or a portion of user interface in a FragmentActivity. You can combine multiple fragments in a single activity to build a multi-pane UI and reuse a fragment in multiple activities. |
+| Recycler view | A flexible view for providing a limited window into a large data set. |
+| Adapter |  A subclass of RecyclerView.Adapter responsible for providing views that represent items in a data set |
+
 
 ## Overview
 Drinking Buddies is a social platform which allows users to match up with others based off their drink preference. Users select their preferences for group size, type of drink, and location, and are matched with other users with similar selections. Drinking Buddies also offers a solution to users with busy schedules who struggle to find a time to meet up with friends. With options to automatically pick a time to meet based off synced calendars, as well as providing suggestions for where to go, meeting up with friends will never be easier and straightforward.
