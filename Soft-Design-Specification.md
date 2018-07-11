@@ -16,7 +16,7 @@ For the User Manual, refer to the _Guide Pages_ segment in the User Interface Pr
 ### Problems that came up with the SDS
 | # | Issue |
 | :--- |:---|
-| 1 | Team members were unfamiliar with various aspects of UML Modeling such as Deployment Diagrams, and CRC Cards & Class Diagrams which caused confusion among the team and led to significant amounts of time being spent learning these models and implementing them for our project | 
+| 1 | Team members were unfamiliar with various aspects of UML Modeling such as Deployment Diagrams, CRC Cards & Class Diagrams, and use-case diagrams which caused confusion among the team and led to significant amounts of time being spent learning these models and implementing them for our project | 
 | 2 | Team members were originally unclear what the persistence heading entailed however this was later mitigated by talking to the teacher and talking to other groups as well as further online research | 
 | 3 | The risks section in the SDS were describing the risks of the actual product and marketing related risks rather than the risks posed to the actual development of the app | 
 
