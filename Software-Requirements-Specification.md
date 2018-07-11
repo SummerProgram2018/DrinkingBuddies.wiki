@@ -5,6 +5,7 @@
 | Unfamiliar with coding language/style      | High|  Go through online tutorials, man pages, online examples to become more familiar with Java and app development as a whole |
 | New environment | Medium     |    Find locations such as group meeting rooms for a quieter space to work with less distractions. Use phones as personal hotspots when the wifi is being extremely slow |
 | Version Control | Medium     |    Make sure every team member is set up correctly with Git and knows how to use it effectively |
+| Time Constraint | High | Work efficiently during the allotted times to work on the project as well as in spare time at night after classes to make sure the project gets completed on time |
 
 # Introduction
 ## Goal
@@ -28,7 +29,7 @@ Drinking Buddies is a social platform which allows users to match up with others
 | Businesses - Restaurants, Bars, cafés     | Retailer|   Establishments will be responsible for the monetisation of Drinking Buddies. This is through partnership where local businesses can sponsor their content to appear highlighted or suggested to users. This strategy ensures that pop-up and banner advertisements won’t be required, ultimately improving the app experience.|
 
 ## Main Use-case Diagram
-![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/UserCaseDiagramV2.png "Logo Title Text 1")
+![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/UserCaseDiagramV3.png "Main use-case diagram")
 
 # User Stories
 ## Case 1
