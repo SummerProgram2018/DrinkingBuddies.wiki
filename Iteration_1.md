@@ -28,6 +28,8 @@ In the first iteration, there were only a few basic features that were aimed to 
 | Setting up necessary software/equipment| During the first few days, there was a lot of time spent trying to download and set up the Android Studio IDE as well as the correct emulators|
 | Internet Connection | The internet connection has been unreliable and is prone to randomly dropping out, and even just straight up not connecting |
 | Version control | There were a few issues regarding the version control we are implementing for this project. The biggest being lack of experience using version control which has led to some confusion |
+| Android Studio crashing | Jonny's laptop not being able to open Android Studio for long lengths of time before it eventually crashes |
+| Low PC specs | Luis' laptop not having enough RAM to be able to run the emulator without his computer crashing |
 
 ## Total Estimation
 Below is a breakdown of each goal and when it is expected to be completed by.
@@ -54,6 +56,9 @@ Below is a breakdown of each goal and when it is expected to be completed by.
 **Friday 06/07/2018 1:30pm**<br>
 After the first week of development, the entire team reflected on what got achieved and what could have been improved. It was clear that in the first few days progress was slow due to issues downloading the IDE's and emulators. This could have been better improved if these tasks were already completed back in Australia with faster and more reliable internet connections. Some members of the team were also unfamiliar with Java and app development as a whole. This could have been less of an issue with more preparation before the program in learning the basics of Java and getting used to the Android Studio IDE.
 
+**Thursday 12/07/2018 6:00pm**<br>
+Looking back on all the progress since the last week, not everything was perfect and as how it was expected to be, but there has still been meaningful and significant progress. The basics of the UI were completed and are ready to demo however there is little implementation of a server and database due to more time being spent on UI than anticipated. This was the fault of a few issues the team encountered including laptops not being able to run Android Studio effectively, and also a few conflicts when trying to combine everyone's code through version control which slowed down productivity. The issue of combining code was eventually solved by debugging the merged code and fixing it to all work synchronously. From then on the team were very careful to learn from this experience and push and pull much more regularly to avoid similar conflicts in the future.
+
 # Process, Methods & Tools
 | Process | Method | Tools |
 | :------------- |:-------------| :-------------|
@@ -64,4 +69,4 @@ After the first week of development, the entire team reflected on what got achie
 |  Look into options for the database | Online research | <ul><li>Internet Connection</li><li>Laptops</li>|
 
 # Next Iteration Planning
-Iteration 1 set up Iteration 2 nicely as most tasks are already planned and delegated. The mock sketches of the layouts of each tab serve as a template of what is hoped to be achieved by the demo for the prototype, so for Iteration 2 most of the work is just executing the already planned tasks.
+Iteration 1 was more designing and implementing the user interface of the app, only sticking with core functionality due to time constraints. Iteration 2 would entail implementing the more advanced features of the App including the matching algorithms, implementing the server, a proper chat system as well as algorithms for suggesting drink options based off the users previous orders and what companies that are partnered are promoting.
