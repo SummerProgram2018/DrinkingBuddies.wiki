@@ -28,7 +28,7 @@ Chiau Global aims to revolutionise the social aspect of meeting up for drinks th
 
 
 ## Overview
-Drinking Buddies is a social platform which allows users to match up with others based off their drink preference. Users select their preferences for group size, type of drink, and location, and are matched with other users with similar selections. Drinking Buddies also offers a solution to users with busy schedules who struggle to find a time to meet up with friends. With options to automatically pick a time to meet based off synced calendars, as well as providing suggestions for where to go, meeting up with friends will never be easier and straightforward.
+Drinking Buddies is a social platform which allows users to match up with others based off their drink preference. Users select their preferences for group size, type of drink, and location, and are matched with other users with similar selections. Drinking Buddies also offers a solution to users with busy schedules who struggle to find a time to meet up with friends. With options to automatically pick a time to meet based off synced calendars, as well as providing suggestions for where to go, meeting up with friends will never be easier and more straightforward.
 
 # Use Cases
 ## Actor & Stakeholder Table
