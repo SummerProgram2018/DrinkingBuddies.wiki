@@ -47,6 +47,8 @@ Below is a breakdown of each goal and when it is expected to be completed by.
 | :------------- |:-------------|
 |  04/07/2018  | <ul><li>Group discussion sorting out individual strengths and weaknesses</li><li>Sorted out team roles and basic tasks each member should get started on</li> |
 |  05/07/2018  | <ul><li>Updates on where everyone was at with their designated work from the day prior</li><li>Delegation of tasks that need to be completed before the demo on friday afternoon</li> |
+|  09/07/2018  | <ul><li>Discussion on what got completed in the last week</li><li>Discussion on what needs to be done between now and the proper presentation on Friday</li><li>Mannie to work on backgrounds/logo's</li><li>Luis, Jonah, Aira, Wesley to continue working on App</li><li>Jonny to continue on documentation</li> |
+|  11/07/2018  | <ul><li>Meeting the day before presentation</li><li>Finalising where everyone is at with their respective sections</li><li>Jonny to work on presentation layout and content</li><li>Others to look over and edit where necessary when completed</li> |
 
 # Retrospective
 **Friday 06/07/2018 1:30pm**<br>
