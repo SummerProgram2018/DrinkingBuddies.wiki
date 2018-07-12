@@ -150,5 +150,5 @@ It is required that any user running the app have an operating system over versi
 <br><br><br><br><br><br>Example layout of the user reporting an individual that they met up with. The user has to provide reasoning.<br><br><br><br><br><br><br><br><br><br>
 
 ## Profiles
-<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/22.png">
+<img align="left" width="212" height="362.5" src="https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/23.png">
 <br><br><br><br><br><br>Layout of the profile tab. All personal information can be viewed and changed here.<br><br><br><br><br><br><br><br><br><br>
