@@ -84,7 +84,7 @@ A variety of hardware is required for the development of the Drinking Buddies pr
 It is also worth mentioning the code written in Android Studio was designed for a Nexus5X model, so while the app will still function for any other android device, it is optimised for the Nexus5X.
 
 ## Additional Requirements
-It is required that any user running the app have an operating system over version 4.1 (Jellybean).
+It is required that any user running the app have an operating system over version 8.1 (Oreo).
 
 # User Interface Prototype
 ## Prototype Overview
