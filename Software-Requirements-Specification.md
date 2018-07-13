@@ -26,6 +26,17 @@ Chiau Global aims to revolutionise the social aspect of meeting up for drinks th
 | Recycler view | A flexible view for providing a limited window into a large data set. |
 | Adapter |  A subclass of RecyclerView.Adapter responsible for providing views that represent items in a data set |
 
+The below table describes the multiplicity options used in the Use Case Diagram.
+
+| Multiplicity | Option | Cardinality |
+| --- | --- | --- |
+| 0..0 | 0 | Collection must be empty |
+| 0..1 |  | No instances or one instance |
+| 1..1 | 1 | Exactly one instance |
+| 0..* | * | Zero or more instances |
+| 1..* |  | At least one instance |
+| 5..5 | 5 | Exactly 5 instances |
+| m..n |  | At least m but no more than n instances |
 
 ## Overview
 Drinking Buddies is a social platform which allows users to match up with others based off their drink preference. Users select their preferences for group size, type of drink, and location, and are matched with other users with similar selections. Drinking Buddies also offers a solution to users with busy schedules who struggle to find a time to meet up with friends. With options to automatically pick a time to meet based off synced calendars, as well as providing suggestions for where to go, meeting up with friends will never be easier and more straightforward.
