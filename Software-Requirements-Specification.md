@@ -67,7 +67,7 @@ A variety of hardware is required for the development of the Drinking Buddies pr
 | Tool        | Description|
 | :------------- |:-------------|
 | Internet Connection     | Strong enough connection to the internet to be able to download IDE's, view web pages for research etc.|
-| Laptop     | Laptop/Computer which is powerful enough to run android studio and the emulator. Emulators use large amounts of ram|
+| Laptop     | Laptop/Computer which is powerful enough to run android studio and the emulator. Emulators use large amounts of RAM|
 | Android Mobile phone     | To see how the app fully functions on a non-emulator device, a physical android mobile phone will be necessary|
 
 It is also worth mentioning the code written in Android Studio was designed for a Nexus5X model, so while the app will still function for any other android device, it is optimised for the Nexus5X.
