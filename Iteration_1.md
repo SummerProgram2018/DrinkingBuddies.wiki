@@ -70,4 +70,4 @@ Looking back on all the progress since the last week, not everything was perfect
 |  Look into options for the database | Online research | <ul><li>Internet Connection</li><li>Laptops</li>|
 
 # Next Iteration Planning
-Iteration 1 was more designing and implementing the user interface of the app, only sticking with core functionality due to time constraints. Iteration 2 would entail implementing the more advanced features of the App including the matching algorithms, implementing the server, a proper chat system as well as algorithms for suggesting drink options based off the users previous orders and what companies that are partnered are promoting.
+Iteration 1 was more designing and implementing the user interface of the app, only sticking with core functionality due to time constraints. Iteration 2 would entail implementing the more advanced features of the app including the matching algorithms, implementing the server, a proper chat system as well as algorithms for suggesting drink options based off the users previous orders and what companies that are partnered are promoting.
