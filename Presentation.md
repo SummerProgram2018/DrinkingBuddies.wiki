@@ -1,1 +1,1 @@
-[Presentation](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/Drinking%20Buddies%20Presentation.pdf "Powerpoint presentation delivered on 13/07/2018").
+[Presentation](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/Drinking%20Buddies%20Presentation.pdf "Powerpoint presentation delivered on 13/07/2018")
