@@ -30,6 +30,7 @@ In the first iteration, there were only a few basic features that were aimed to 
 | Version control | There were a few issues regarding the version control we are implementing for this project. The biggest being lack of experience using version control which has led to some confusion |
 | Android Studio crashing | Jonny's laptop not being able to open Android Studio for long lengths of time before it eventually crashes |
 | Low PC specs | Luis' laptop not having enough RAM to be able to run the emulator without his computer crashing |
+| No VPN | Luis' laptop did not have a VPN installed so we were unable to consider using Firebase for our database|
 
 ## Total Estimation
 Below is a breakdown of each goal and when it is expected to be completed by.
