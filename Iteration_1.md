@@ -1,5 +1,5 @@
 # Iteration Goals
-In the first iteration, there were only a few basic features that were aimed to be implemented due to the struggle of adjusting to a new work environment and getting everything necessary for app development. A table of specific goals can e found below.
+In the first iteration, there were only a few basic features that were aimed to be implemented due to the struggle of adjusting to a new work environment and getting everything necessary for app development. A table of specific goals can be found below.
 
 | Goal | Description|
 | :------------- |:-------------|
@@ -37,9 +37,9 @@ Below is a breakdown of each goal and when it is expected to be completed by.
 | Goal | Expected date of completion |
 | :------------- |:-------------|
 |  Design app layout  | 03/07/2018 |
-|  Basic UI functionality  | 06/07/2018 |
-|  Server  | 08/07/2018 |
-|  Database  | 08/07/2018 |
+|  Basic UI functionality  | 11/07/2018 |
+|  Server  | 13/07/2018 |
+|  Database  | 13/07/2018 |
 
 ## Screenshots
 
