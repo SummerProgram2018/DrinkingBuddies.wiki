@@ -30,7 +30,6 @@ For the User Manual, refer to the _Guide Pages_ segment in the User Interface Pr
 ## Deployment Diagrams
 
 ![alt text](https://github.com/SummerProgram2018/DrinkingBuddies/blob/master/pictures/deplyment.png)
-## CRC Cards and Class Diagrams
 
 
 ## Behaviour: Sequence and/or state diagrams
